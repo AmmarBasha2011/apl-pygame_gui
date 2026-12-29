@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pygame_gui للغة APL
 
 واجهات داخل ألعاب pygame. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pygame_gui`.
